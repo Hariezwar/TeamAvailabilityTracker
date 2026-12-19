@@ -1,148 +1,383 @@
-# TeamSync – Team Availability Tracker
+# 🚀 TeamSync – Team Availability Tracker
 
-A modern, responsive full-stack Team Availability Tracker built with **Python (Flask)**, **SQLite**, **HTML5**, **CSS3**, and **JavaScript (Fetch API)**.
+<p align="center">
+  <strong>Your Team. Your Time. In Sync.</strong>
+</p>
 
-## Internship & Task Information
+<p align="center">
+  A modern, responsive team availability dashboard built with Python Flask, SQLite, HTML, CSS, and JavaScript.
+</p>
 
-- **Program:** VirtualWorks Full Stack Development Internship
-- **Task:** Task 5 – Team Availability Tracker
+<p align="center">
+  <a href="https://teamavailabilitytracker-6smn.onrender.com">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Application-5B45D5?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
 
-## Live Demo
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Flask-blue?style=flat-square&logo=python" alt="Python Flask">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite" alt="SQLite">
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange?style=flat-square" alt="Frontend">
+  <img src="https://img.shields.io/badge/Status-Deployed-success?style=flat-square" alt="Deployment">
+  <img src="https://img.shields.io/badge/Responsive-Yes-brightgreen?style=flat-square" alt="Responsive">
+</p>
 
-- **Live URL:** _Placeholder – update after deploying to Render_
+---
 
-## Features
+## 🌐 Live Application
 
-- **Real-time Team Overview:** View all 8 team members with initials-based avatars, roles, and current availability status.
-- **Summary Dashboard:** Displays Total Team Members, Available Members, and Unavailable Members at a glance.
-- **Confirmed Toggle Updates:** Disables the toggle while saving, shows a `Saving...` indicator, waits for HTTP 200 from the server, and only then updates the card and counts.
-- **Failure Resilience:** Automatically reverts the toggle, preserves the original card colour and counts, and displays a friendly error message if a request fails.
-- **Persistent Storage:** Saves all availability changes in SQLite (`team.db`) so refreshes and restarts retain the latest state.
-- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens with 44x44px+ touch targets and no horizontal scrolling.
+<p align="center">
+  <a href="https://teamavailabilitytracker-6smn.onrender.com">
+    <img src="https://img.shields.io/badge/OPEN_TEAMSYNC-Dashboard-6046D9?style=for-the-badge&logo=render&logoColor=white" alt="Open TeamSync">
+  </a>
+</p>
 
-## Technologies Used
+**Live URL:** https://teamavailabilitytracker-6smn.onrender.com
 
-- **Backend:** Python 3, Flask, Gunicorn
-- **Database:** SQLite
-- **Frontend:** HTML5, CSS3 (Grid, Flexbox, CSS Variables), Vanilla JavaScript (Fetch API)
+Experience the TeamSync dashboard and explore the team's availability status.
 
-## Project Structure
+---
+
+## 📌 Project Overview
+
+**TeamSync** is a web-based Team Availability Tracker designed to help users monitor the availability of team members through a simple and interactive dashboard.
+
+The application displays team members, their roles, and their current availability status. Users can update availability using interactive toggle switches, while the changes are saved in an SQLite database through a Python Flask backend.
+
+The dashboard also provides dynamic availability statistics, making it easier to understand the team's current status at a glance.
+
+---
+
+## 🎯 Internship Task Requirements
+
+**Internship:** VirtualWorks – Full Stack Development Internship
+
+**Task 5:** Team Availability Tracker
+
+The project was developed to satisfy the following requirements:
+
+| No. | Requirement | Implementation |
+|---|---|---|
+| 1 | Display 5–8 sample team members | Displays 8 team members with names and roles |
+| 2 | Create a members database | Uses SQLite for persistent storage |
+| 3 | GET `/members` | Retrieves all team members |
+| 4 | PATCH `/members/<id>` | Updates individual availability |
+| 5 | Availability indicators | Green for available and grey for unavailable |
+| 6 | Server-confirmed updates | Updates the interface after successful server confirmation |
+| 7 | Error handling | Reverts failed updates and displays an error |
+| 8 | Available members count | Displays dynamically calculated availability statistics |
+| 9 | Responsive layout | Supports desktop, tablet, and mobile screens |
+| 10 | Persistent data | Retains saved availability after page refresh |
+
+---
+
+## ✨ Key Features
+
+### 📊 Interactive Dashboard
+- Displays the total number of team members.
+- Shows available and unavailable members.
+- Presents dynamically calculated availability statistics.
+- Provides a clean and organized dashboard.
+
+### 👥 Team Member Management
+- Displays 8 sample team members.
+- Shows member names and professional roles.
+- Uses profile initials for visual identification.
+- Provides individual availability controls.
+
+### 🟢 Availability Management
+- Interactive availability toggle switches.
+- Green styling for available members.
+- Grey styling for unavailable members.
+- Updates availability through Flask API requests.
+- Reflects changes after server confirmation.
+
+### 💾 Database Persistence
+- SQLite database integration.
+- Stores team member information and availability.
+- Retains changes after refreshing the application.
+
+### ⚡ Error Handling
+- Handles unsuccessful availability updates.
+- Reverts the toggle when an update fails.
+- Displays an error notification instead of showing an incorrect state.
+
+### 📱 Responsive Interface
+- Modern dashboard design.
+- Organized team member cards.
+- Responsive layouts for different screen sizes.
+- Clean and user-friendly interface.
+
+---
+
+## 🖥️ Application Screenshots
+
+### 1. TeamSync Dashboard
+
+The main dashboard displaying the application header, team statistics, and member cards.
+
+![TeamSync Dashboard](screenshots/dashboard.png)
+
+### 2. Team Availability – Initial State
+
+Displays the team members with a combination of available and unavailable statuses.
+
+![Team Availability Overview](screenshots/availability-overview.png)
+
+### 3. Availability Status Updates
+
+Demonstrates how member availability and dashboard statistics change when toggle switches are updated.
+
+![Availability Updated](screenshots/availability-updated.png)
+
+### 4. Updated Dashboard State
+
+Shows the dashboard after multiple availability changes, with the corresponding member cards and statistics.
+
+![Updated TeamSync Dashboard](screenshots/dashboard-updated.png)
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web framework and REST API |
+| SQLite | Database and persistent storage |
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Dynamic interactions and API communication |
+| Render | Cloud deployment |
+| Git & GitHub | Version control and source code hosting |
+
+---
+
+## ⚙️ Application Architecture
+
+TeamSync follows a simple client-server architecture.
 
 ```text
-virtualworks-full-stack-development-task-5/
-├── api_contract.md
+          USER
+           |
+           v
+   HTML + CSS + JavaScript
+           |
+           v
+       Flask Backend
+           |
+      REST API
+           |
+     +-----+------+
+     |            |
+     v            v
+ GET /members   PATCH /members/<id>
+     |            |
+     +-----+------+
+           |
+           v
+      SQLite Database
+           |
+           v
+   Updated Team Availability
+           |
+           v
+      Dashboard UI
+```
+
+---
+
+## 🔌 API Endpoints
+
+The application uses the following REST API endpoints:
+
+### 1. GET – Retrieve Team Members
+
+```http
+GET /members
+```
+
+Retrieves all team members and their current availability status from the database.
+
+### 2. PATCH – Update Member Availability
+
+```http
+PATCH /members/<id>
+```
+
+Updates the availability status of a specific team member.
+
+The frontend waits for the backend response before reflecting a successful update.
+
+---
+
+## 📂 Project Structure
+
+```text
+TeamSync/
+│
+├── app.py
+├── members.json
+├── requirements.txt
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   └── app.js
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── availability-overview.png
+│   ├── availability-updated.png
+│   └── dashboard-updated.png
+│
 ├── check_members.py
 ├── failure_testing.md
 ├── mobile_checklist.md
-├── README.md
-├── README_template.md
-├── README.txt
-└── starter/
-    ├── app.py
-    ├── members.json
-    ├── requirements.txt
-    ├── team.db (generated on first run)
-    └── static/
-        ├── app.js
-        ├── index.html
-        └── style.css
+└── README.md
 ```
 
-## Installation Instructions (Windows)
+*Note: Adjust the folder names in this structure if your actual repository uses a different arrangement.*
 
-1. Open PowerShell in the `starter` folder:
-   ```powershell
-   cd "virtualworks-full-stack-development-task-5\starter"
-   ```
-2. Create a virtual environment:
-   ```powershell
-   py -m venv .venv
-   ```
-3. Install dependencies:
-   ```powershell
-   .\.venv\Scripts\python -m pip install -r requirements.txt
-   ```
+---
 
-## Running the Flask Application
+## 🚀 Installation & Setup
 
-Start the server from the `starter` folder:
+Follow these steps to run TeamSync locally.
 
-```powershell
-.\.venv\Scripts\python app.py
+### Prerequisites
+
+- Python 3.x
+- pip package manager
+- Git
+- A code editor such as VS Code
+
+### Step 1: Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Then open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser.
+### Step 2: Navigate to the Project Folder
 
-## API Documentation
-
-### `GET /members`
-
-Returns all team members ordered by name.
-
-- **Response (`200 OK`):**
-  ```json
-  [
-    {
-      "id": 1,
-      "name": "Harini Agarwal",
-      "role": "Project lead",
-      "available": true
-    }
-  ]
-  ```
-
-### `PATCH /members/<id>`
-
-Updates a member's availability.
-
-- **Request Body:**
-  ```json
-  { "available": false }
-  ```
-- **Responses:**
-  - `200 OK`: Returns the updated member object.
-  - `400 Bad Request`: `{"error": "Send {\"available\": true} or false."}` when JSON is invalid or `available` is missing/not a boolean.
-  - `404 Not Found`: `{"error": "No member with id <id>."}` when the member ID does not exist.
-
-## Database Information
-
-- Uses SQLite (`team.db` by default, or `DB_PATH` environment variable in production).
-- On first run, `init_db()` creates the `members` table and seeds the 8 sample members from `members.json` only if the table is empty.
-- Existing availability states are preserved across page refreshes and server restarts.
-
-## Testing Instructions
-
-With the Flask server running, open a second terminal in `virtualworks-full-stack-development-task-5` and run:
-
-```powershell
-py check_members.py
+```bash
+cd TeamSync
 ```
 
-## Failure-Testing Instructions
+### Step 3: Create a Virtual Environment
 
-1. **Server Error (`FAIL_PATCH=1`):**
-   ```powershell
-   $env:FAIL_PATCH = "1"
-   .\.venv\Scripts\python app.py
-   ```
-   Click any toggle: the server returns HTTP 500, the toggle reverts, the count stays unchanged, and an error banner appears. Reset with `Remove-Item Env:FAIL_PATCH`.
-2. **Offline Mode:** Open Browser DevTools (`F12`) → **Network** → **Offline**, then click a toggle. The request fails, the toggle reverts, and an error message is shown.
-3. **Slow Network:** Open DevTools → **Network** → **Slow 3G**, then click a toggle. The toggle is disabled and the card dims with `Saving...` until the response arrives.
+```bash
+python -m venv venv
+```
 
-## Screenshots
+Activate it on Windows:
 
-- **Desktop Screenshot:** _Placeholder – add desktop screenshot here_
-- **Mobile Screenshot:** _Placeholder – add mobile screenshot here_
+```bash
+venv\Scripts\activate
+```
 
-## Deployment Information (Render)
+### Step 4: Install Dependencies
 
-- **Root Directory:** `virtualworks-full-stack-development-task-5/starter`
-- **Build Command:** `pip install -r requirements.txt`
-- **Start Command:** `gunicorn app:app --bind 0.0.0.0:$PORT`
-- **Environment Variables:**
-  - `DB_PATH=/var/data/team.db` (points SQLite to a Render Persistent Disk)
-- **Persistent Disk:** Attach a Render Persistent Disk mounted at `/var/data` so `team.db` is retained across deployments and restarts.
+```bash
+pip install -r requirements.txt
+```
 
-## Conclusion
+### Step 5: Run the Application
 
-TeamSync fulfills all Task 5 requirements with a clean Flask + SQLite backend, strict API contract compliance, confirmed-update toggle behaviour, and a responsive, portfolio-ready UI.
+```bash
+python app.py
+```
+
+### Step 6: Open in Browser
+
+```text
+http://127.0.0.1:5000
+```
+
+The TeamSync dashboard should now be available locally.
+
+---
+
+## 🧪 Testing & Verification
+
+The following important application scenarios should be checked:
+
+| Test Scenario | Expected Result |
+|---|---|
+| Load the dashboard | All 8 team members appear |
+| Retrieve members | GET endpoint returns member data |
+| Change availability | PATCH endpoint updates the database |
+| Refresh the page | Previously saved statuses remain |
+| Failed API request | Previous status is restored |
+| Available count | Matches the member cards |
+| Mobile screen | Dashboard adapts to smaller screens |
+
+**Official Internship Checker:** `check_members.py`
+
+Run the checker using:
+
+```bash
+python check_members.py
+```
+
+---
+
+## ☁️ Deployment
+
+The application is deployed using **Render**.
+
+**Deployment Platform:** Render
+
+**Live Application:**  
+https://teamavailabilitytracker-6smn.onrender.com
+
+---
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building full-stack web applications using Python Flask.
+- Creating and integrating REST APIs.
+- Performing CRUD-related database operations.
+- Working with SQLite for persistent data storage.
+- Connecting frontend JavaScript with backend APIs.
+- Implementing asynchronous requests and error handling.
+- Designing responsive and interactive dashboards.
+- Deploying web applications using Render.
+- Managing project source code using Git and GitHub.
+
+---
+
+## 🔮 Future Enhancements
+
+- User authentication and role-based access.
+- Add, edit, and remove team members.
+- Real-time team availability updates.
+- Team activity history.
+- Advanced team analytics.
+- Calendar-based availability scheduling.
+
+---
+
+## 👨‍💻 Developed As Part Of
+
+**VirtualWorks – Full Stack Development Internship**
+
+**Task 5 – Team Availability Tracker**
+
+Built with dedication using Python, Flask, SQLite, HTML, CSS, and JavaScript.
+
+---
+
+<p align="center">
+  <strong>TeamSync – Your Team. Your Time. In Sync.</strong>
+</p>
+
+<p align="center">
+  <a href="https://teamavailabilitytracker-6smn.onrender.com">Live Application</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/Hariezwar">GitHub Profile</a>
+</p>

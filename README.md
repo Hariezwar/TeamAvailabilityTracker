@@ -116,25 +116,29 @@ The project was developed to satisfy the following requirements:
 
 The main dashboard displaying the application header, team statistics, and member cards.
 
-![TeamSync Dashboard](screenshots/dashboard.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 132140" src="https://github.com/user-attachments/assets/4f96550b-44e6-4ed8-a9d3-e405626123dd" />
+
 
 ### 2. Team Availability – Initial State
 
 Displays the team members with a combination of available and unavailable statuses.
 
-![Team Availability Overview](screenshots/availability-overview.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 132206" src="https://github.com/user-attachments/assets/d5eaf64b-cef7-44ae-9f78-fddc9a64e834" />
+
 
 ### 3. Availability Status Updates
 
 Demonstrates how member availability and dashboard statistics change when toggle switches are updated.
 
-![Availability Updated](screenshots/availability-updated.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 132153" src="https://github.com/user-attachments/assets/d312b8d4-ea6b-43ca-923b-8fa49384a264" />
+
 
 ### 4. Updated Dashboard State
 
 Shows the dashboard after multiple availability changes, with the corresponding member cards and statistics.
 
-![Updated TeamSync Dashboard](screenshots/dashboard-updated.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 132322" src="https://github.com/user-attachments/assets/e2e4018b-c955-497f-b8e0-2dc608f1d9fa" />
+
 
 ---
 

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeamSync – Team Availability Tracker</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">TS</div>
+        <div>
+          <span class="brand-name">TeamSync</span>
+          <h1>Team Availability Tracker</h1>
+          <p class="subtitle">Stay connected. Know who's available.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary-grid" aria-label="Availability summary">
+        <article class="summary-card">
+          <span class="summary-label">Total Members</span>
+          <strong id="total-count" class="summary-value">0</strong>
+        </article>
+        <article class="summary-card summary-available">
+          <span class="summary-label">Available</span>
+          <strong id="available-count" class="summary-value">0</strong>
+        </article>
+        <article class="summary-card summary-unavailable">
+          <span class="summary-label">Unavailable</span>
+          <strong id="unavailable-count" class="summary-value">0</strong>
+        </article>
+      </section>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <section id="members" class="grid" aria-label="Team members"></section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
